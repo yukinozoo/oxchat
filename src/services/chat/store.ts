@@ -2072,8 +2072,10 @@ const streamReply = async (sessionId: string, initial: AssistantMessage, request
           tokens: budget,
           forceStandard: standardForced,
         })
-        if (built.standardOnly && !fallbackNotified) {
-          // 降级是自动发生的，用轻提示告知，不打断输入（下次提问会自动回到扩展模式）
+        if (built.standardOnly && !fallbackNotified && finalSearch) {
+          // 只有「这轮本来要联网、最后却因长对话没搜成」才提示。
+          // 两步法检索成功时 finalSearch 已置 false（资料挂在本轮提问上，联网照常可用）；
+          // 没开搜索时的标准模式只是内部字段降级，不必打扰用户。
           fallbackNotified = true
           showToast({ key: 'replyStandardFallback' })
         }

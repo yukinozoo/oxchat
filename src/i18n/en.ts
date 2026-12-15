@@ -1097,7 +1097,7 @@ export const en = {
   replyForbidden: 'Access denied (403): check whether the API key may use this model',
   replyNotFound: 'Endpoint not found (404): check the API address and gateway settings',
   replyMethodNotAllowed: 'The endpoint rejected this request (405): a gateway or proxy may be blocking it',
-  replyStandardFallback: 'This conversation is long, so it was sent in plain-text mode (web search is off for this turn and returns next time)',
+  replyStandardFallback: 'This conversation is long, so web search was unavailable for this turn and it was sent in plain-text mode',
   replyInputTooLong:
     'This message is about {tokens} tokens, over the {limit}-token per-request limit of {model}. Split it or switch to a model with a larger context.',
   uploadUnsupportedImage: 'Unsupported image format — convert it to JPG or PNG first',

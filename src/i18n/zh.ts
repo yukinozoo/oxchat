@@ -1080,7 +1080,7 @@ export const zh = {
   replyForbidden: '服务端拒绝访问（403）：检查 API Key 是否有该模型的权限',
   replyNotFound: '接口地址不存在（404）：检查 API 地址与网关配置',
   replyMethodNotAllowed: '接口不接受这种请求（405）：可能是网关或代理拦截',
-  replyStandardFallback: '这条对话太长了，已自动切换为纯文本模式发送（联网搜索本轮不可用，下次提问会恢复）',
+  replyStandardFallback: '这条对话较长，本轮没能联网搜索，已按纯文本模式发送',
   replyInputTooLong: '这条消息约 {tokens} token，超过当前模型的单轮上限 {limit}（{model}）。请拆分内容或改用上下文更大的模型后再发。',
   uploadUnsupportedImage: '该图片格式不受支持，请转成 JPG/PNG 后再试',
   folderNew: '新建分组',
